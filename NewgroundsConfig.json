@@ -1,20 +1,21 @@
 {
 	"name": "Newgrounds",
 	"description": "One of the most well known online communities",
-	"author": "Lofiat",
-	"authorUrl": "https://www.github.com/Loafiat",
+	"author": "Blazeape595692",
+	"authorUrl": "https://www.github.com/Blazeape595692",
 	
-	"sourceUrl": "https://github.com/Loafiat/NewgroundsPlugin/",
-	"repositoryUrl": "https://github.com/Loafiat/NewgroundsPlugin/NewgroundsConfig.json",
+	"sourceUrl": "https://raw.githubusercontent.com/Blazeape595692/NewgroundsPlugin/refs/heads/main/NewgroundsConfig.json",
+	"repositoryUrl": "https://github.com/Blazeape595692/NewgroundsPlugin",
 	"scriptUrl": "./NewgroundsScript.js",
 	"version": 9,
 	
 	"iconUrl": "./Newgrounds.png",
-	"id": "002c7f46-5a93-492d-b5e3-91b621993be8",
+	"id": "4f480e7b-4161-4c6b-8864-fb6b8730b695",
 	
 	"scriptSignature": "",
 	"scriptPublicKey": "",
 	"packages": ["Http", "DOMParser"],
+	
 	"authentication": {
 		"loginUrl": "https://www.newgrounds.com/passport/mode/iframe",
 		"userAgent": "Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.6099.230 Mobile Safari/537.36",
@@ -23,7 +24,6 @@
 		],
 		"loginWarning": "Does not exit automatically"
 	},
-	
 	"allowEval": false,
 	"allowUrls": [
 		"everywhere"
